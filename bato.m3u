@@ -78,5 +78,8 @@ https://css.d6e3eds5e065t5.help//hls/arda.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xM0HA30.png" group-title="Ulusal",Halk TV
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
 
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/67/Atv_logosu-0.png/revision/latest?cb=20170823201131" group-title="Ulusal",ATV
+https://css.d6e3eds5e065t5.help//atv/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/s7aygkq." group-title="Ulusal",Sözcü TV
 https://5gemreozbkn.tcecz5g.xyz:443/play/mrOMXdUivc3RD4zw39faL2XSER2QshU2IebWd0WRqGZY3R6z8wGBNFjYNW7wXbC-/m3u8
